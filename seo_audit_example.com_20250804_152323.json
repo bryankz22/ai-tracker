@@ -1,0 +1,119 @@
+{
+  "meta_tags": {
+    "title": {
+      "exists": true,
+      "content": "Example Domain",
+      "length": 14,
+      "optimal": false,
+      "issues": [
+        "Title too short (< 30 characters)"
+      ]
+    },
+    "description": {
+      "exists": false,
+      "issues": [
+        "Missing meta description"
+      ]
+    },
+    "keywords": {
+      "exists": false,
+      "content": "",
+      "note": "Meta keywords are not used by search engines anymore"
+    },
+    "viewport": {
+      "exists": true,
+      "content": "width=device-width, initial-scale=1",
+      "mobile_friendly": true
+    },
+    "charset": {
+      "exists": true,
+      "content": "utf-8"
+    },
+    "robots": {
+      "exists": false,
+      "content": "",
+      "allows_indexing": true
+    },
+    "canonical": {
+      "exists": false,
+      "href": ""
+    },
+    "og_tags": {
+      "count": 0,
+      "tags": {}
+    },
+    "twitter_tags": {
+      "count": 0,
+      "tags": {}
+    }
+  },
+  "headings": {
+    "headings": {
+      "h1": [
+        "Example Domain"
+      ],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": [],
+      "h6": []
+    },
+    "issues": [],
+    "h1_count": 1,
+    "total_headings": 1
+  },
+  "images": {
+    "total_images": 0,
+    "missing_alt": 0,
+    "empty_alt": 0,
+    "missing_title": 0,
+    "large_files": [],
+    "issues": []
+  },
+  "links": {
+    "total_links": 1,
+    "internal_links": 0,
+    "external_links": 1,
+    "nofollow_links": 0,
+    "broken_links": [],
+    "issues": []
+  },
+  "content": {
+    "word_count": 30,
+    "character_count": 220,
+    "sentence_count": 3,
+    "avg_sentence_length": 10.0,
+    "paragraph_count": 2,
+    "issues": [
+      "Content too short (< 300 words)"
+    ]
+  },
+  "technical": {
+    "status_code": 200,
+    "response_time": 0.61,
+    "content_type": "text/html",
+    "server": "",
+    "ssl_enabled": true,
+    "redirects": 0,
+    "page_size": 1256,
+    "gzip_enabled": true,
+    "issues": []
+  },
+  "structured_data": {
+    "json_ld": [],
+    "microdata": 0,
+    "rdfa": 0,
+    "issues": []
+  },
+  "overall_score": {
+    "score": 77,
+    "grade": "C",
+    "deductions": [
+      "Suboptimal title length (-5)",
+      "Missing meta description (-10)",
+      "Insufficient content (-8)"
+    ]
+  },
+  "audit_date": "2025-08-04T15:23:23.884652",
+  "url": "https://example.com"
+}

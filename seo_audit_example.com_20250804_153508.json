@@ -1,0 +1,340 @@
+{
+  "meta_tags": {
+    "title": {
+      "exists": true,
+      "content": "Example Domain",
+      "length": 14,
+      "optimal": false,
+      "issues": [
+        "Title too short (< 30 characters)"
+      ]
+    },
+    "description": {
+      "exists": false,
+      "issues": [
+        "Missing meta description"
+      ]
+    },
+    "keywords": {
+      "exists": false,
+      "content": "",
+      "note": "Meta keywords are not used by search engines anymore"
+    },
+    "viewport": {
+      "exists": true,
+      "content": "width=device-width, initial-scale=1",
+      "mobile_friendly": true
+    },
+    "charset": {
+      "exists": true,
+      "content": "utf-8"
+    },
+    "robots": {
+      "exists": false,
+      "content": "",
+      "allows_indexing": true
+    },
+    "canonical": {
+      "exists": false,
+      "href": ""
+    },
+    "og_tags": {
+      "count": 0,
+      "tags": {}
+    },
+    "twitter_tags": {
+      "count": 0,
+      "tags": {}
+    }
+  },
+  "headings": {
+    "headings": {
+      "h1": [
+        "Example Domain"
+      ],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": [],
+      "h6": []
+    },
+    "issues": [],
+    "h1_count": 1,
+    "total_headings": 1
+  },
+  "keywords": {
+    "total_words": 30,
+    "unique_words": 21,
+    "word_frequency": {
+      "domain": 4,
+      "example": 2,
+      "use": 2,
+      "illustrative": 1,
+      "examples": 1,
+      "documents": 1,
+      "literature": 1,
+      "without": 1,
+      "prior": 1,
+      "coordination": 1,
+      "asking": 1,
+      "permission": 1,
+      "more": 1,
+      "information": 1
+    },
+    "keyword_density": {
+      "domain": 13.33,
+      "example": 6.67,
+      "use": 6.67,
+      "illustrative": 3.33,
+      "examples": 3.33,
+      "documents": 3.33,
+      "literature": 3.33,
+      "without": 3.33,
+      "prior": 3.33,
+      "coordination": 3.33,
+      "asking": 3.33,
+      "permission": 3.33,
+      "more": 3.33,
+      "information": 3.33
+    },
+    "target_keyword_analysis": {
+      "example": {
+        "count": 3,
+        "density": 10.0,
+        "in_title": true,
+        "in_h1": true,
+        "in_meta_description": false
+      },
+      "website": {
+        "count": 0,
+        "density": 0.0,
+        "in_title": false,
+        "in_h1": false,
+        "in_meta_description": false
+      },
+      "demo": {
+        "count": 0,
+        "density": 0.0,
+        "in_title": false,
+        "in_h1": false,
+        "in_meta_description": false
+      }
+    },
+    "issues": [
+      "High keyword density for \"example\" (10.0%) - risk of keyword stuffing",
+      "Low keyword density for \"website\" (0.0%)",
+      "Low keyword density for \"demo\" (0.0%)"
+    ]
+  },
+  "content": {
+    "word_count": 30,
+    "character_count": 220,
+    "sentence_count": 3,
+    "avg_sentence_length": 10.0,
+    "paragraph_count": 2,
+    "issues": [
+      "Content too short (< 300 words)"
+    ]
+  },
+  "images": {
+    "total_images": 0,
+    "missing_alt": 0,
+    "empty_alt": 0,
+    "missing_title": 0,
+    "large_files": [],
+    "issues": []
+  },
+  "site_speed": {
+    "response_time": 0.54,
+    "page_size": 1256,
+    "compression_enabled": true,
+    "caching_headers": {
+      "cache-control": "max-age=1275",
+      "expires": "Not set",
+      "etag": "\"84238dfc8092e5d9c0dac8ef93371a07:1736799080.121134\"",
+      "last-modified": "Mon, 13 Jan 2025 20:11:20 GMT"
+    },
+    "cdn_usage": false,
+    "external_resources": 0,
+    "recommendations": [
+      "Consider using a CDN for better global performance"
+    ]
+  },
+  "mobile": {
+    "viewport_tag": true,
+    "responsive_images": 0,
+    "font_size_readable": true,
+    "touch_elements": 1,
+    "mobile_css": false,
+    "amp_support": false,
+    "issues": []
+  },
+  "crawlability": {
+    "robots_txt_accessible": false,
+    "robots_meta": {},
+    "sitemap_references": [],
+    "internal_linking": 0,
+    "noindex_pages": 0,
+    "canonical_issues": [],
+    "url_structure": {
+      "https": true,
+      "www_consistency": false,
+      "url_length": 19,
+      "parameters": false,
+      "fragments": false
+    },
+    "issues": []
+  },
+  "technical": {
+    "status_code": 200,
+    "response_time": 0.54,
+    "content_type": "text/html",
+    "server": "",
+    "ssl_enabled": true,
+    "redirects": 0,
+    "page_size": 1256,
+    "gzip_enabled": true,
+    "issues": []
+  },
+  "structured_data": {
+    "json_ld": [],
+    "microdata": 0,
+    "rdfa": 0,
+    "issues": []
+  },
+  "domain_authority": {
+    "domain_age": null,
+    "ssl_certificate": true,
+    "domain_authority_signals": {
+      "domain_length": 11,
+      "subdomain_usage": false,
+      "tld_type": "com",
+      "https_adoption": true
+    },
+    "external_link_patterns": {
+      "outbound_links": 1,
+      "social_media_links": 0,
+      "authority_domains": 0
+    },
+    "trust_signals": {
+      "privacy_policy": false,
+      "terms_of_service": false,
+      "contact_information": false,
+      "about_page": false,
+      "social_proof": 0
+    },
+    "recommendations": [
+      "Consider linking to authoritative sources to improve credibility",
+      "Add a privacy policy page",
+      "Add clear contact information",
+      "Add testimonials, reviews, or other social proof elements"
+    ]
+  },
+  "links": {
+    "total_links": 1,
+    "internal_links": 0,
+    "external_links": 1,
+    "nofollow_links": 0,
+    "broken_links": [],
+    "issues": []
+  },
+  "local_seo": {
+    "structured_data_business": false,
+    "nap_consistency": {
+      "found_nap": [],
+      "issues": []
+    },
+    "google_maps_embed": false,
+    "local_keywords": 1,
+    "contact_page": false,
+    "address_markup": false,
+    "phone_markup": false,
+    "business_hours": false,
+    "reviews_markup": false,
+    "recommendations": [
+      "Add local business schema markup",
+      "Consider embedding Google Maps with your location",
+      "Add a dedicated contact page with NAP information"
+    ]
+  },
+  "user_experience": {
+    "navigation": {
+      "main_nav_found": false,
+      "breadcrumbs": false,
+      "footer_nav": false,
+      "menu_items": 0
+    },
+    "content_quality": {
+      "readability_score": 85.0,
+      "avg_paragraph_length": 13.0,
+      "list_usage": 0,
+      "multimedia_content": 0
+    },
+    "accessibility": {
+      "alt_text_coverage": 0,
+      "heading_structure": true,
+      "form_labels": 0,
+      "skip_links": false,
+      "lang_attribute": false
+    },
+    "site_structure": {
+      "depth_levels": 0,
+      "page_hierarchy": "good",
+      "url_structure": "good"
+    },
+    "recommendations": [
+      "Add clear main navigation menu",
+      "Consider adding breadcrumb navigation",
+      "Improve alt text coverage for images",
+      "Add lang attribute to HTML tag"
+    ]
+  },
+  "overall_score": {
+    "score": 41,
+    "grade": "F",
+    "category_scores": {
+      "on_page": 18,
+      "technical": 15,
+      "user_experience": 5,
+      "local_seo": 0,
+      "authority": 3
+    },
+    "deductions": [
+      "Suboptimal title length (-2)",
+      "Missing meta description (-3)",
+      "Insufficient content (-4)",
+      "Keyword optimization issues (-3)",
+      "No CDN detected (-2)",
+      "No responsive images detected (-2)",
+      "No mobile-specific CSS detected (-2)",
+      "Robots.txt not accessible (-2)",
+      "No sitemap references found (-2)",
+      "No main navigation found (-4)",
+      "No breadcrumb navigation (-2)",
+      "No footer navigation (-2)",
+      "Poor alt text coverage (-3)",
+      "Missing lang attribute (-2)",
+      "No multimedia content (-2)",
+      "No local business schema (-3)",
+      "No NAP information found (-3)",
+      "No contact page detected (-2)",
+      "No Google Maps integration (-2)",
+      "No links to authority domains (-3)",
+      "No privacy policy (-2)",
+      "No clear contact information (-2)",
+      "No social proof elements (-3)",
+      "No social media presence (-2)"
+    ],
+    "max_possible_score": 100,
+    "scoring_breakdown": {
+      "on_page_seo": "30 points",
+      "technical_seo": "25 points",
+      "user_experience": "20 points",
+      "local_seo": "10 points",
+      "authority_signals": "15 points"
+    }
+  },
+  "audit_date": "2025-08-04T15:35:08.492828",
+  "url": "https://example.com",
+  "audit_type": "comprehensive"
+}

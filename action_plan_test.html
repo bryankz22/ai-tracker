@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Action Plan Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; }
+        .section { border: 2px solid #ddd; border-radius: 8px; margin: 20px 0; }
+        .header { background: #667eea; color: white; padding: 15px; cursor: pointer; }
+        .content { padding: 20px; display: none; background: #f8f9fa; }
+        .content.show { display: block; }
+        .action-plan { background: #e3f2fd; padding: 15px; border-radius: 5px; margin-top: 15px; }
+        .metric { background: white; padding: 10px; margin: 10px 0; border-radius: 5px; display: flex; justify-content: space-between; }
+        .good { color: #27ae60; }
+        .warning { color: #f39c12; }
+        .bad { color: #e74c3c; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Action Plan Test Dashboard</h1>
+        
+        <form id="test-form">
+            <input type="url" id="url" placeholder="https://example.com" value="https://example.com" style="width: 70%; padding: 10px;">
+            <button type="submit" style="padding: 10px 20px; background: #667eea; color: white; border: none; border-radius: 5px;">Test Audit</button>
+        </form>
+        
+        <div id="results"></div>
+    </div>
+
+    <script>
+        document.getElementById('test-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const url = document.getElementById('url').value;
+            const resultsDiv = document.getElementById('results');
+            
+            resultsDiv.innerHTML = '<p>🔄 Running audit...</p>';
+            
+            try {
+                // Start audit
+                const response = await fetch('/api/audit', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ url: url, keywords: [] })
+                });
+                
+                const data = await response.json();
+                const auditId = data.audit_id;
+                
+                // Wait for results
+                setTimeout(() => pollForResults(auditId), 3000);
+                
+            } catch (error) {
+                resultsDiv.innerHTML = `<p>❌ Error: ${error.message}</p>`;
+            }
+        });
+        
+        async function pollForResults(auditId) {
+            try {
+                const response = await fetch(`/api/audit/${auditId}`);
+                const data = await response.json();
+                
+                if (response.status === 202) {
+                    setTimeout(() => pollForResults(auditId), 2000);
+                    return;
+                }
+                
+                displayResults(data.results);
+                
+            } catch (error) {
+                document.getElementById('results').innerHTML = `<p>❌ Error: ${error.message}</p>`;
+            }
+        }
+        
+        function displayResults(results) {
+            console.log('Results:', results); // Debug log
+            
+            const html = `
+                <div class="section">
+                    <div class="header" onclick="toggleSection(this)">
+                        📝 On-Page SEO Analysis (Click to expand)
+                    </div>
+                    <div class="content">
+                        ${generateOnPageContent(results)}
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="header" onclick="toggleSection(this)">
+                        ⚙️ Technical SEO Analysis (Click to expand)
+                    </div>
+                    <div class="content">
+                        ${generateTechnicalContent(results)}
+                    </div>
+                </div>
+            `;
+            
+            document.getElementById('results').innerHTML = html;
+        }
+        
+        function toggleSection(header) {
+            const content = header.nextElementSibling;
+            content.classList.toggle('show');
+        }
+        
+        function generateOnPageContent(results) {
+            const meta = results.meta_tags || {};
+            
+            let html = '<h4>Metrics:</h4>';
+            
+            if (meta.title) {
+                html += `
+                    <div class="metric">
+                        <span>Title Tag</span>
+                        <span class="${meta.title.exists ? 'good' : 'bad'}">
+                            ${meta.title.exists ? (meta.title.length + ' chars') : 'Missing'}
+                        </span>
+                    </div>
+                `;
+            }
+            
+            // Always show action plan for testing
+            html += `
+                <div class="action-plan">
+                    <h5>🔧 Action Plan - On-Page SEO Fixes</h5>
+                    <ul>
+                        <li><strong>Step 1:</strong> Optimize your title tag (30-60 characters)</li>
+                        <li><strong>Step 2:</strong> Add compelling meta description (120-160 characters)</li>
+                        <li><strong>Step 3:</strong> Use exactly one H1 tag with primary keyword</li>
+                        <li><strong>Step 4:</strong> Increase content to 300+ words if needed</li>
+                    </ul>
+                    <div style="margin-top: 10px; padding: 10px; background: #fff3e0; border-radius: 5px;">
+                        <strong>💡 Priority:</strong> Fix title and meta description issues first for immediate impact
+                    </div>
+                </div>
+            `;
+            
+            return html;
+        }
+        
+        function generateTechnicalContent(results) {
+            const technical = results.technical || {};
+            
+            let html = '<h4>Metrics:</h4>';
+            
+            if (technical.response_time !== undefined) {
+                html += `
+                    <div class="metric">
+                        <span>Response Time</span>
+                        <span class="${technical.response_time <= 2 ? 'good' : 'warning'}">
+                            ${technical.response_time}s
+                        </span>
+                    </div>
+                `;
+            }
+            
+            if (technical.ssl_enabled !== undefined) {
+                html += `
+                    <div class="metric">
+                        <span>SSL Certificate</span>
+                        <span class="${technical.ssl_enabled ? 'good' : 'bad'}">
+                            ${technical.ssl_enabled ? 'Enabled' : 'Disabled'}
+                        </span>
+                    </div>
+                `;
+            }
+            
+            // Always show action plan for testing
+            html += `
+                <div class="action-plan">
+                    <h5>⚡ Action Plan - Technical SEO Fixes</h5>
+                    <ul>
+                        <li><strong>Step 1:</strong> Install SSL certificate if not present</li>
+                        <li><strong>Step 2:</strong> Optimize images to reduce file sizes</li>
+                        <li><strong>Step 3:</strong> Enable browser caching</li>
+                        <li><strong>Step 4:</strong> Use a CDN for faster content delivery</li>
+                        <li><strong>Step 5:</strong> Minify CSS and JavaScript files</li>
+                    </ul>
+                    <div style="margin-top: 10px; padding: 10px; background: #ffebee; border-radius: 5px;">
+                        <strong>⚠️ Priority:</strong> SSL certificate and page speed should be fixed immediately
+                    </div>
+                </div>
+            `;
+            
+            return html;
+        }
+    </script>
+</body>
+</html>
